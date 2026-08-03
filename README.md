@@ -13,7 +13,7 @@
 
 ```yaml
 name: Manasa Marigoli
-location: Rostock, Germany 🇩🇪
+location: Rostock, Germany
 experience: 3+ Years
 Education: MSc Computer Science @ University of Rostock
 current_role: Working Student @ Nordex
