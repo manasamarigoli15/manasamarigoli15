@@ -40,13 +40,20 @@ interests:
 
 ---
 
-### 🌐 Full Stack Development
+### ⚙️ Backend & APIs
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+---
+
+### 🌐 Frontend
+
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
@@ -58,7 +65,9 @@ interests:
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD43B?style=flat-square)
-![LLM](https://img.shields.io/badge/LLMs-blue?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-0FA958?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![Mistral AI](https://img.shields.io/badge/Mistral_AI-F97316?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-green?style=flat-square)
 ![CNN](https://img.shields.io/badge/CNN-FF6B6B?style=flat-square)
 ![Grad--CAM](https://img.shields.io/badge/Grad--CAM-FF9800?style=flat-square)
@@ -105,13 +114,13 @@ interests:
 
 ### 🏢 Enterprise & Business Applications
 
-![SAP ECC](https://img.shields.io/badge/SAP_ECC-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![SAP ECC](https://img.shields.io/badge/SAP_ECC-0FAAFF?style=flat-square&logo=sap&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-03787C?style=flat-square&logo=microsoftsharepoint&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B441?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
