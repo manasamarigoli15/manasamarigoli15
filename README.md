@@ -20,10 +20,10 @@ current_role: Working Student @ Nordex
 previous_role: Software Engineer @ Happiest Minds
 
 interests:
-  - Artificial Intelligence
-  - Computer Vision
+  - Artificial Intelligence 
   - Generative AI
   - Full Stack Development
+  - Data Analysis
 ```
 
 ---
