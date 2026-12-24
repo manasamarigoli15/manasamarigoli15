@@ -54,8 +54,6 @@ interests:
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ---
 
@@ -66,8 +64,7 @@ interests:
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv)
 ![Transformers](https://img.shields.io/badge/Transformers-FFD43B?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-0FA958?style=flat-square)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
-![Mistral AI](https://img.shields.io/badge/Mistral_AI-F97316?style=flat-square)
+![LLMs](https://img.shields.io/badge/🧠_LLMs-8B5CF6?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-green?style=flat-square)
 ![CNN](https://img.shields.io/badge/CNN-FF6B6B?style=flat-square)
 ![Grad--CAM](https://img.shields.io/badge/Grad--CAM-FF9800?style=flat-square)
@@ -90,7 +87,6 @@ interests:
 ![Azure](https://img.shields.io/badge/Azure-06B6D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-3B82F6?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F97316?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-A855F7?style=flat-square&logo=githubactions&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-22C55E?style=flat-square&logo=azuredevops&logoColor=white)
 
 ---
@@ -98,7 +94,6 @@ interests:
 ### 🗄️ Databases
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j)
 
